@@ -1,0 +1,10 @@
+h1 {
+    text-align: center;
+    margin-top: 50px; 
+}
+p {
+    color: #333333;
+    max-width: 800px;
+    margin: 20px auto; 
+    line-height: 1.6;
+}
